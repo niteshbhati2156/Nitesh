@@ -1,0 +1,5 @@
+{
+  "name": "ResumeAI",
+  "description": "An AI-powered resume builder that extracts data from existing documents and helps you craft the perfect CV using Google Gemini.",
+  "requestFramePermissions": []
+}
